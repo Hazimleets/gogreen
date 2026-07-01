@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "709662675404",
+    "project_id": "gogreenapp-8de1b",
+    "storage_bucket": "gogreenapp-8de1b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:709662675404:android:849e3d6c75781987bc4d69",
+        "android_client_info": {
+          "package_name": "com.gogreen.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "709662675404-vdcmfbftm2s7771jt8tafkrtci611l5d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv_Hsnz3j6u5FUDTgJcqNSClw6IxYfEk4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "709662675404-vdcmfbftm2s7771jt8tafkrtci611l5d.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "709662675404-aosu83fg8l0thhg29l41fggobp2ealvo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.projectApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
